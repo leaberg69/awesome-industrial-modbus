@@ -87,6 +87,7 @@ Critical for development and CI — let you test Modbus master code without phys
 ## CLI Tools
 
 - **[aem-modbus-cli](https://github.com/leaberg69/aem-modbus-cli)** - Open-source Python CLI for Modbus RTU/TCP diagnostics: `scan` (sweep IDs 1-247), `baudrate` (auto-detect), `read` (with retry diagnostics), `bench` (RTT and error rate measurement). MIT.
+- [iot-probe](https://github.com/anguoyang/iot-probe) - Read-only Modbus TCP/RTU probe (Python, zero dependencies): scans unit IDs, auto-detects byte order / word swap / address offset for 32-bit values, exports point lists to CSV and one-click diagnostics bundles. FC03/FC04 only - writes are refused in code. MIT-style field tool, cross-platform.
 - [mbtget](https://github.com/sourceperl/mbtget) - Simple Modbus/TCP client written in Perl.
 - [ctmodbus](https://github.com/ControlThings-io/ctmodbus) - Multi-purpose Modbus protocol interaction tool.
 - [mbusd](https://github.com/3cky/mbusd) - Modbus TCP to Modbus RTU gateway daemon (open-source).
