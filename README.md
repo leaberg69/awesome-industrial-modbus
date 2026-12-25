@@ -97,6 +97,7 @@ Critical for development and CI — let you test Modbus master code without phys
 - [QModMaster](https://sourceforge.net/projects/qmodmaster/) - Free Modbus master/slave application using libmodbus. Qt-based, cross-platform.
 - [Modbus Doctor](https://www.modbusdoctor.com/) - Commercial Windows GUI for Modbus debugging.
 - [Modbus Poll / Modbus Slave](https://www.modbustools.com/) - Industry-standard commercial Modbus testing GUI (Windows).
+- [Modbus Bench](https://www.agileautomation.ca/products/modbus-bench) - Commercial Windows/Linux Modbus TCP/RTU desktop app: slave simulator, master, register scanner and map builder, with a built-in MCP server.
 
 ## Network Analysis
 
