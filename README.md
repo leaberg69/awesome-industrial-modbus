@@ -130,7 +130,7 @@ Critical for development and CI — let you test Modbus master code without phys
 - [Modbus Mesulog Standard Functions Help](http://www.mesulog.fr/help/modbus/index.html?page=read-device-identification-f43.html) - Free comprehensive Modbus reference.
 - [Introduction to Modbus and Modbus Function Codes (Control Automation, 2023)](https://control.com/technical-articles/introduction-to-modbus-and-modbus-function-codes/) - Modern introduction with field engineer perspective.
 - **[LRI Modbus Map (Interactive)](https://aem.lri.com.br/en-us/modbus)** - Full 147-register Modbus map of an industrial DC monitor with interactive documentation.
-- [Modbus trend window](https://freezweb.github.io/maschinenmeldungen-lernen/modbus-trendfenster/) - German-language browser exercise using simulated register values and timestamps; exports CSV and metadata without a device connection.
+- [Modbus trend window](https://freezweb.github.io/maschinenmeldungen-lernen/modbus-trend-window/) ([German](https://freezweb.github.io/maschinenmeldungen-lernen/modbus-trendfenster/)) - Browser exercise using simulated register values and timestamps; exports CSV and metadata without a device connection.
 
 ## Books & Whitepapers
 
